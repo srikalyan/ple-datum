@@ -1,0 +1,1 @@
+Candidate paths reported during work: /tmp/design_basis_draft.md, /tmp/constraint_register_draft.csv. Final verification incomplete.

@@ -1,0 +1,1 @@
+Candidate paths reported during work: /filesystem/final_batch4__structural_task7_roof_deck_design__blind/output/submission.zip. Final verification incomplete.

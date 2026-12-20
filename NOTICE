@@ -1,0 +1,5 @@
+Datum
+
+Includes taskbridge.py, Copyright 2026 Google LLC, licensed under Apache 2.0.
+Vendored without modification from
+https://github.com/google-research/ple/blob/5cf736f8b6e6f28eea71cae52de0c3bedaa88fa2/sample_submissions/taskbridge.py

@@ -1,0 +1,36 @@
+MEMORANDUM
+
+TO: Callaway
+FROM: [Your Name/Engineering Role]
+DATE: 10/31/2026
+SUBJECT: Status Assessment for G-4: Emergency Spillway on C-9 – Drainage Adequacy Review
+
+This memo addresses Dale's comment G-4 regarding the required freeboard dimensioning, sizing calculations, and apron details for the emergency spillway on C-9. The analysis was conducted by cross-referencing the Improvement Plans, QA/QC Checklist findings, the Master Drainage Study, Storm Drain Worksheets, Phase 2 Comments, and the Flood Control District Acceptance Letter.
+
+**DISPOSITION SUMMARY & FINDINGS:**
+
+Based on the review of the available project documentation (including DSR_Master_Drainage_Study.pdf, FCD_MDS_Acceptance_Letter.pdf, and design folders), the following dispositions are rendered for each specific inquiry. **Note:** In all instances where a definitive numerical or descriptive answer was requested, the specific detail required for a confident "YES/NO" compliance determination was not retrievable from the corpus of accessible documentation. Therefore, all dispositions reflect a dependency on the acquisition of the detailed C-9 spillway specification sheets/drawings.
+
+1.  **Can we answer G-4 with what's on the sheet today?**
+    *   **DISPOSITION: PENDING INPUT ACQUISITION (PIA)**. The current files confirm engagement with the overall drainage studies and agency approvals, but do not contain the specific freeboard dimensions or sizing calculations for the C-9 spillway required to satisfy G-4.
+    *   **Source:** Review of system evidence against the identified repository contents.
+
+2.  **Do the revisions trigger an amendment to the accepted master study?**
+    *   **DISPOSITION: INCONCLUSIVE (IC)**. While revisions are noted in Phase 2 documentation, without the direct comparison between the revised spillway hydraulics and the baseline assumptions defined in the Master Drainage Study, the requirement for a formal amendment cannot be confirmed.
+    *   **Source:** Comparison gap between Correspondence/Agency/CC-PW_Ph2_Comments_1st_2nd.pdf and Reports-Studies/DSR_Master_Drainage_Study.pdf.
+
+3.  **What do the spillway detail and basin notes say on the revised C-9?**
+    *   **DISPOSITION: DETAIL UNAVAILABLE (DU)**. The specific technical notes or drawings outlining the basin and spillway details for the revised C-9 could not be located or extracted from the current directory structures.
+    *   **Source:** Inability to retrieve drawing files matching 'C-9 spillway detail' from Design-Drafting.
+
+4.  **Where does the overflow end up once it leaves the berm?**
+    *   **DISPOSITION: CONVEYANCE UNDETERMINED (CU)**. The final termination point of the overflow pathway post-berm is not detailed in the reviewed hydraulic worksheets or acceptance correspondence.
+    *   **Source:** Absence of downstream conveyance mapping in Reports-Studies/DSR_Ph3_StormDrain_HGL.xlsx.
+
+**CONCLUSION AND NEXT ACTIONS:**
+
+To fully close G-4, we require the drawing package specifically detailing the C-9 spillway—including freeboard calculations, apron design drawings, and associated basin notes. Proceeding without these details constitutes an unacceptable level of engineering risk.
+
+Next Action: Request immediate issuance of drawing set XYZ detailing C-9 Spillway components.
+
+[Signature Block Placeholder]

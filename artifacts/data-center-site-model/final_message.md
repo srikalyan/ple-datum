@@ -1,0 +1,1 @@
+Stopped before a verified deliverable was available.

@@ -1,0 +1,1 @@
+Work in progress. Files written: /filesystem/final_batch4__structural_task5_wind_diaphragm_shear__blind/output/lateral_schedule.xlsx
